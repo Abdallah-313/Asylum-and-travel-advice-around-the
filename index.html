@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang=	"ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نصائح لجوء وسفر</title>
+<style>
+  body {
+   font-family: 'Changa', sans-serif;
+    background-image: linear-gradient(rgba(3,10,18,0.35), rgba(3,10,18,0.35)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+    text-align: right;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+  }
+
+  header {
+  text-align: center;
+    padding: 15px;
+    font-size: 1.2em;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    margin: 0 7px;
+}
+
+
+  section {
+  background: rgba(0,0,0,0.5);
+  margin: 6px;
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.3);
+  font-size: 1em; 
+}
+
+
+  h2 {
+    color: gold;
+    font-size: 1.2em;
+  }
+
+  button {
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 5px;
+  }
+
+  button:hover {
+    background: #0056b3;
+  }
+
+  ul {
+    line-height: 1.9;
+  }
+
+  a {
+    color: #66ccff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 0.8em;
+    padding: 10px;
+    color: #ccc;
+  }
+
+  .social {
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  .social img {
+    width: 28px;
+    vertical-align: middle;
+    margin-left: 8px;
+  }
+/* تنسيق العنوان والعلم */
+.detail-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* يجعل المسافة بين العنوان والعلم */
+  flex-direction: row-reverse;    /* يبدل الاتجاه ليصبح العلم على اليسار */
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+/* شكل العلم */
+.flag-circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 100%;
+  overflow: hidden;
+  border: 2px solid rgba(255,255,255,0.3);
+  box-shadow: 0 0 10px rgba(255,255,255,0.2);
+  animation: flagShow 0.8s ease forwards;
+  opacity: 0;
+  transform: scale(0.8) rotate(-30deg);
+float: left;
+ margin-left: 1px;
+ margin-top: -30px;
+pointer-events: none;
+
+
+
+}
+
+.flag-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* حركة لطيفة عند الظهور */
+@keyframes flagShow {
+  0% { opacity: 0; transform: scale(0.8) rotate(-30deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+
+/* 🟡 عنوان الهيدر */
+.header-title {
+  color: gold;
+  font-size: 1.2em;
+  font-weight: bold;
+  text-align: center;
+  flex: 1;
+}
+
+/* 🎯 الأيقونات الجانبية */
+.side-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.side-icons a img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  padding: -1px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.side-icons a img:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 10px gold;
+}
+
+
+  .side-icons a img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .header-title {
+    font-size: 1em;
+  }
+
+/* ✨ تلاشي تدريجي عند الاقتراب من الهيدر */
+section {
+ transition: none;
+
+}
+/* يجعل بداية الأقسام بعد الهيدر مباشرة */
+body {
+  padding-top: 5px; /* عدّل الرقم حسب ارتفاع الهيدر */
+}
+
+}
+
+.cases-section h2 {
+  color: gold;
+  margin-bottom: 9px;
+}
+
+.cases-section h3 {
+  color: #ffd700;
+  font-size: 1.1em;
+}
+
+.cases-section button {
+  background: #007BFF;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background 0.3s ease;
+
+
+}
+
+.cases-section button:hover {
+  background: #0056b3;
+}
+
+.details-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 9px;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+<style>
+.contact-section {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px;
+  text-align: right;
+  color: #fff;
+}
+
+.contact-section input,
+.contact-section textarea {
+  width: 65%;
+  padding: 30px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 1em;
+}
+
+.contact-section button {
+  background: #007BFF;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-section button:hover {
+  background: #0056b3;
+}
+
+</style>
+
+<script>
+function toggle(id) {
+  const box = document.getElementById(id);
+  box.style.display = (box.style.display === "none" || box.style.display === "") ? "block" : "none";
+}
+</script>
+<script>
+  function toggle(id) {
+    // إغلاق جميع الصناديق المفتوحة أولاً
+    const allDetails = document.querySelectorAll('.details-box');
+    allDetails.forEach(detail => {
+      if (detail.id !== id) {
+        detail.style.display = 'none';
+      }
+    });
+
+    // فتح أو إغلاق القسم المطلوب فقط
+    const target = document.getElementById(id);
+    target.style.display = (target.style.display === 'none' || target.style.display === '') 
+      ? 'block' 
+      : 'none';
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+<div style="font-family:'Amiri', serif; font-size:15px; line-height:1.6;">
+</head>
+<body>
+
+<header>
+  <!-- ✅ أيقونات اليمين -->
+  <div class="side-icons">
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.appcreator24.com/app3799163-uzey92" target="_blank" title="شارك على فيسبوك">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="فيسبوك">
+    </a>
+    <a href="https://api.whatsapp.com/send?text=https://www.appcreator24.com/app3799163-uzey92" target="_blank" title="شارك على واتساب">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="واتساب">
+    </a>
+  </div>
+
+  <!-- ✨ العنوان -->
+  <div class="header-title">نصائح لجوء وسفر حول العالم</div>
+
+  <!-- ✅ أيقونات اليسار -->
+  <div class="side-icons">
+    <a href="https://t.me/share/url?url=https://www.appcreator24.com/app3799163-uzey92&text=شارك%20هذا%20الموقع" target="_blank" title="شارك على تيليجرام">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/2048px-Telegram_logo.svg.png"تليجرام">
+    </a>
+    <a href="mailto:?subject=نصائح لجوء وسفر&body=اطلع على هذا الرابط: https://www.appcreator24.com/app3799163-uzey92" title="مشاركة عبر البريد">
+      <img src="https://downlody.com/wp-content/uploads/2025/03/gmail-thumbnail.png" alt="البريد">
+    </a>
+  </div>
+</header>
+
+
+<section class="visa-section": id="visa-section">
+
+  <div class="section-header">
+    <h2>🛂   فيزا الشنغن </h2>
+    <div class="flag-circle">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="علم الاتحاد الأوروبي">
+    </div>
+  </div>
+  <button onclick="toggle('visaDetails')">عرض التفاصيل</button>
+<h2> معلومات حول تأشيرة الشنغن  :</h2>
+  <div id="visaDetails"class="details-box" style="display:none; margin-top:10px;">
+<h2>1. متطلبات فيزا ايطاليا:</h2>
+    <ul>
+      <li>تأييد عمل.</li>
+      <li>كشف حساب بنكي لآخر 6 أشهر.</li>
+      <li>جواز سفر صالح لمدة لا تقل عن 6 أشهر.</li>
+      <li>سند ملكية عقار.</li>
+      <li>سنة سيارة أو ما يثبت امتلاكها.</li>
+      <li>حجز فندقي مبدئي.</li>
+      <li>حجز طيران مبدئي.</li>
+      <li>تأمين صحي للسفر.</li>
+      <li>خطة سير الرحلة.</li>
+    </ul>
+    <p style="color:gold;">📌 هذه المتطلبات تنطبق على جميع دول منطقة شنغن.</p>
+
+  </div>
+</section>
+
+<section class="visa-turkey" :="" id="visa-turkey">
+
+  <div class="section-header">
+    <h2>🛂 فيزا تركيا</h2>
+    <div class="flag-circle">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/250px-Flag_of_Turkey.svg.png" alt="علم تركيا
+">
+    </div>
+  </div>
+  <button onclick="toggle('visaturkeyDetails')">عرض التفاصيل</button>
+<h2>معلومات حول تأشيرة تركيا:</h2>
+
+  <div id="visaturkeyDetails" class="details-box" style="display: none; margin-top: 10px;">
+
+    <ul>
+<h2>تأيد عمل :</h2>
+      <li>اذا جنت موضف تجيب استمرارية عمل مع هوية الوضيفة مالتك 
+
+و اذا تاجر تجيب السجل التجاري مع غرفة التجارة و شهادة التجارة اذا جانت عندك 
+
+و اذا تشتغل بشركة لازم تجيب منهم تأييد استمرارية عمل مع سجل ابشركة و اوراق الشركة</li>
+<h2>كشف حساب (كشف الحساب تقويه للملف وليس شرط اساسي) :</h2>
+      <li>حساب بنكي متحرك بمدة 6 اشهر او3 اشهر او مرا واحده بمبلغ  5000$.</li>
+<h2>جواز سفر :</h2>
+      <li>جواز سفر صالح لمدة لا تقل عن 6 أشهر.</li>
+<h2>سند ملكية عقار  :</h2>
+      <li>ا كان عندك بيت تجيب الهم سند البيت حتى لو مو بأسمك بسم اهلك ابوك او امك او حتى لو الاخوة 
+
+السيارة تجيب الهم سنوية السيارة مع اجازة السوق.</li>
+
+<h2>متطلبات اضافيه   :</h2>
+      <li>و اخر شي خطة السفر 
+تجهز طيرانك ذهاب و اياب
+و حجز الفندقي
+و الاماكن السياحية الي راح تزورها 
+
+يعني مثلاً تكللهم اريد اروح 7 ايام سياحة التركيا
+تحجز الطيران ؏ـلى هذا الاساس طيارة الذهاب اول يوم و الاياب باليوم السابع 
+
+حجزت الفندق مثلاً تكللهم اريد اروح 3 ايام لروما و 3 ايام بمدينة البندقية 
+كون حجوزاتك الفندقية تصير بهل المكانين
+
+خطة السفر تكللهم مثلاً اريد اشوف متحف الكذا و معلم الكذا و ازور شلالات الكذا 
+كون تسوي زيارتك حسب المدن الي بيهن الحجز الفندقي 
+و ركز ؏ـلى المواعيد يعني ديربالك تحجز مثلاً لمتحف و هوة بهذا اليوم بي مغلق عدهم عطلة 
+هاي النقطة كون تنتبهلها كلش زين.</li>
+    
+    </ul>
+    
+  </div>
+</section>
+
+<section id="migration">
+  <div class="section-header">
+    <h2>🌍 الهجرة الشرعية</h2>
+    <div class="flag-circle">
+      <img src="https://www.europarabct.com/wp-content/uploads/2018/06/%D8%B5%D9%88%D8%B1-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-2-450x281.jpg"علم كندا">
+    </div>
+  </div>
+  <button onclick="toggle('migrationDetails')">عرض التفاصيل</button>
+<h2>معلومات حول التكوين المهني :</h2>
+  <div id="migrationDetails"class="details-box" style="display:none; margin-top:10px;">
+    <ul>
+      <li>🎓 هو نظام تعليمي عملي يجمع بين الدراسة في مدرسة مهنية والعمل في شركة بنفس الوقت (مدة 2–3.5 سنوات).</a></li>
+      <li>💶 تتقاضى راتب شهري أثناء التدريب (حوالي 800–1400 يورو).</a></li>
+      <li>🗣️ يتطلب لغة ألمانية مستوى B1 وشهادة دراسية (غالبًا ثانوية أو متوسطة).</li>
+      <li>🇩🇪 بعد التخرج تحصل على شهادة رسمية تؤهلك للعمل أو الإقامة الدائمة في ألمانيا.</a></li>
+  <li> رابط التكوين المهني في ألمانيا – 
+        <a href="https://www.make-it-in-germany.com/en/" target="_blank">زيارة الموقع</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="training">
+<div class="section-header">
+  <h2>التدريب </h2>
+  <div class="flag-circle">
+    <img src="https://png.pngtree.com/thumb_back/fh260/background/20241224/pngtree-a-compass-rests-on-an-old-map-symbolizing-exploration-and-adventure-image_16833042.jpg"خريطة أوروبا (مسار)">
+  </div>
+</div>
+
+   
+    <button class="toggle" onclick="toggle('trainingDetails')">عرض التفاصيل</button>
+<h2>معلومات حول الهجرة الغير شرعية:</h2>
+    <div id="trainingDetails"class="details-box" style="display:none; margin-top:8px; text-align:right;">
+      <ul>
+        <li>أولاً: استخراج فيزا تركيا.<button onclick="toggle('visaturkeyDetails'); scrollToSection('visa-turkey');"> عرض تفاصيل الفيزا </button>  </button>
+    
+</button>
+
+</p>
+</li>
+        <li>ثانياً: بعد الوصول إلى تركيا عليك البحث عن شخص يساعدك بالعبور إلى اليونان عن طريق البحر.</li>
+        <li>ثالثاً: بعد الوصول إلى اليونان عليك تقديم اللجوء فيها وانتظر الرد. إذا تم القبول وحصلت على الإقامة يمكنك إكمال طريقك إلى داخل أوروبا عبر الطيران بصورة رسمية.</li>
+        <li>رابعاً: إذا تم رفض طلب لجوئك في اليونان هناك طريقان:
+          <ul>
+            <li>أ. طريق الجواز الشبيه.</li>
+            <li>ب. طريق البر مروراً بالبانيا والجبل الأسود والبوسنة والهرسك وكرواتيا وسلوفينيا وإيطاليا وسويسرا وألمانيا.</li>
+          </ul>
+        </li>
+        <li>خامساً: هناك طرق برية من تركيا:
+          <ul>
+            <li>أ. طريق بلغاريا برًا من خلال الغابات، الانطلاق غالبًا من مدينة كرككلي باتجاه بلغاريا، ثم تقطيع السياج الحدودي والسير عبر الغابات حتى صوفيا، ومن بعدها إلى صربيا ثم البوسنة والهرسك وكرواتيا وسلوفينيا وإيطاليا وألمانيا.</li>
+            <li>ب. طريق اليونان برًا من خلال الغابات، هذا الطريق خطر ومتوقف حاليًا ولا يوجد منه عبور.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+<section id="cases" class="cases-section">
+  <div class="section-header">
+    <h2>💼 الكيسات</h2>
+
+    <div class="flag-circle">
+      <img src="https://png.pngtree.com/png-vector/20190406/ourmid/pngtree-doc-file-document-icon-png-image_913809.jpg" alt="علم الولايات المتحدة">
+    </div>
+
+    <button onclick="toggle('casesDetails')">عرض التفاصيل</button>
+
+    <h3>معلومات حول الكيسات :</h3>
+
+    <div id="casesDetails" class="details-box" style="display:none; margin-top:10px;">
+<h2>1. كيس البدون:</h2>
+      <ul>
+        <li>الآن نوفر لكم كيس البدون فقط.</li>
+        <li>نظراً لحجم الكيسات سوف نرفق لكم رابط قناة التلكرام الخاصة بالكيسات 👇</li>
+        <li>
+          <a href="https://t.me/+wbCU8AEByss1MzIy" target="_blank" style="color:#00aced; font-weight:bold; text-decoration:none;">
+            🔗 انضم إلى قناة الكيسات على التلغرام
+          </a>
+        </li>
+        <li>الوثائق المطلوبة، طريقة التقديم، وخطوات القبول.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="lottery">
+  <div class="section-header">
+  <h2>🇺🇸 اللوتري الأمريكي</h2>
+  <div class="flag-circle">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg" alt="علم الولايات المتحدة">
+  </div>
+</div>
+  <button class="toggle" onclick="toggle('lotteryDetails')">عرض التفاصيل</button>
+<h2>معلومات حول القرعة العشوائية:</h2>
+  <div id="lotteryDetails"class="details-box" style="display:none; margin-top:8px; text-align:right;">
+    <p class="muted">برنامج الهجرة العشوائية إلى الولايات المتحدة (DV Lottery) هو برنامج سنوي تنظمه وزارة الخارجية الأمريكية يمنح فرصة للحصول على الإقامة الدائمة (البطاقة الخضراء – Green Card) لعدد محدود من المتقدمين من مختلف الدول.</p>
+    <ul>
+      <li><strong>موعد التقديم:</strong> عادةً يُفتح التسجيل سنوياً في شهر أكتوبر ويستمر حتى أوائل نوفمبر.</li>
+      <li><strong>شروط الأهلية:</strong>
+        <ul>
+          <li>أن تكون من دولة مؤهلة (غير مستبعدة من البرنامج).</li>
+          <li>امتلاك شهادة الثانوية العامة أو ما يعادلها، أو خبرة عمل سنتين في مجال مؤهل.</li>
+          <li>تعبئة الطلب الإلكتروني بدقة بدون أي أخطاء.</li>
+        </ul>
+      </li>
+      <li><strong>طريقة التقديم:</strong> التسجيل إلكتروني فقط عبر الموقع الرسمي دون أي رسوم.</li>
+      <li><strong>نتائج القرعة:</strong> تُعلن النتائج عادة في شهر مايو من العام التالي.</li>
+      <li><strong>تحذير:</strong> احذر من المواقع أو الوسطاء الذين يطلبون المال — التسجيل مجاني تماماً.</li>
+      <li><strong>الموقع الرسمي للتقديم:</strong><br>
+        <a class="link" href="https://dvprogram.state.gov" target="_blank" rel="noopener">https://dvprogram.state.gov</a>
+      </li>
+    </ul>
+    <p class="muted">نصيحة: احتفظ برقم التأكيد بعد التسجيل ولا تشارك به مع أي شخص.
+
+
+
+  <meta charset="utf-8"><html lang="ar" dir="rtl">
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>نموذج اللوتري — عربي / English</title>
+ <style>
+    .container{max-width:900px;margin:0 auto;background:var(--card);padding:18px;border-radius:10px;box-shadow:0 8px 24px rgba(11,32,70,0.06)}
+    h1{margin:0 0 12px;font-size:1.rem;text-align:center}
+    p.lead{color:var(--muted);margin:6px 0 16px;text-align:center}
+    form .field{display:bloc<!doctype html>
+k;margin-bottom:14px}
+    .label{font-weight:700;margin-bottom:6px}
+    .label small{display:block;font-weight:400;color:var(--muted);font-size:1rem}
+    input[type=text], input[type=tel], input[type=email], select, textarea, input[type=number], input[type=date]{width:80%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;font-size:0.92rem}
+    .inline{display:flex;gap:8px}
+    .inline > *{flex:1}
+    .inline .small{flex:0.6}
+    .hint{font-size:0.50rem;color:var(--muted)}
+    .optional{font-size:0.90rem;color:#6b7280;margin-top:4px}
+    .radio-group, .checkbox-group{display:flex;flex-wrap:wrap;gap:10px}
+    .radio-group label, .checkbox-group label{display:flex;align-items:center;gap:6px;background:#f3f6ff;padding:8px 10px;border-radius:8px;color: #000;}
+    button{color:#fff;padding:10px 14px;border:none;border-radius:8px;font-weight:700;cursor:pointer}
+    @media (max-width:720px){.inline{flex-direction:column}}
+    /* small visual separators */
+    .sep{height:1px;background:#eef2ff;margin:14px 0;border-radius:2px}
+    label .en{display:block;font-weight:500;color:#007bff;font-size:0.85rem}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>نموذج اللوتري  </h1>
+    <p class="lead"> (استمارة تعليميه غير رسميه )<br></p>
+
+    <form id="dvForm" novalidate>
+
+      <!-- 1: الاسم (First / Last / Middle) -->
+      <div class="field">
+        <label class="label">1. الاسم — Name
+         
+        </label>
+        <div class="inline">
+          <input name="first_name" type="text" placeholder="الاسم الأول — First name" required>
+          <input name="last_name" type="text" placeholder="اسم العائلة — Last name" required>
+          <input name="middle_name" type="text" placeholder="الاسم الأوسط —  (اختياري)">
+        </div>
+        <div class="optional">اختياري — Middle name is optional</div>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- 2: الجنس -->
+      <div class="field">
+        <label class="label">2. الجنس — Gender
+          <small>اختر ذكر أو أنثى — Select Male or Female</small>
+        </label>
+        <div class="radio-group" role="radiogroup" aria-label="Gender">
+          <label><input type="radio" name="gender" value="male"> <span class="en">ذكر — Male</span></label>
+          <label><input type="radio" name="gender" value="female"> <span class="en">أنثى — Female</span></label>
+        </div>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- 3: تاريخ الميلاد -->
+      <div class="field">
+        <label class="label">3. تاريخ الميلاد — Date of birth
+          <small>شهر / Month — يوم / Day — سنة / Year</small>
+        </label>
+        <div class="inline">
+          <select name="birth_month">
+            <option value="">شهر — Month</option>
+            <option value="1">1 — January</option>
+            <option value="2">2 — February</option>
+            <option value="3">3 — March</option>
+            <option value="4">4 — April</option>
+            <option value="5">5 — May</option>
+            <option value="6">6 — June</option>
+            <option value="7">7 — July</option>
+            <option value="8">8 — August</option>
+            <option value="9">9 — September</option>
+            <option value="10">10 — October</option>
+            <option value="11">11 — November</option>
+            <option value="12">12 — December</option>
+          </select>
+          <input name="birth_day" type="number" min="1" max="31" placeholder="يوم — Day">
+          <input name="birth_year" type="number" min="1900" max="2100" placeholder="سنة — Year">
+        </div>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- 4: مدينة الميلاد -->
+      <div class="field">
+        <label class="label">4. مدينة الميلاد — City of birth
+          <small>اكتب اسم المدينة كما في الوثائق — Enter city as in passport</small>
+        </label>
+        <input name="birth_city" type="text" placeholder="المدينة — City" required>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- 5: دولة الميلاد (الدول العربية فقط) -->
+      <div class="field">
+        <label class="label">5. دولة الميلاد — Country of birth (Arab countries only)
+          <small>حدد الدوله </small>
+        </label>
+        <select name="birth_country">
+          <option value="">اختر دولة — Select country</option>
+          <option>الجزائر — Algeria</option>
+          <option>البحرين — Bahrain</option>
+          <option>جزر القمر — Comoros</option>
+          <option>جيبوتي — Djibouti</option>
+          <option>مصر — Egypt</option>
+          <option>العراق — Iraq</option>
+          <option>الأردن — Jordan</option>
+          <option>الكويت — Kuwait</option>
+          <option>لبنان — Lebanon</option>
+          <option>ليبيا — Libya</option>
+          <
